@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de IMC</title>
+</head>
+<body>
+<h2>Calculadora de IMC</h2>
+<script>
+let peso = parseFloat(prompt("Digite seu peso em kg:"));
+let altura = parseFloat(prompt("Digite sua altura em metros:"));
+let imc = peso / (altura * altura);
+let classificacao = "";
+if (imc < 18.5) {
+    classificacao = "Abaixo do peso";
+} else if (imc < 25) {
+    classificacao = "Peso normal";
+} else if (imc < 30) {
+    classificacao = "Sobrepeso";
+} else if (imc < 35) {
+    classificacao = "Obesidade grau I";
+} else if (imc < 40) {
+    classificacao = "Obesidade grau II";
+} else {
+    classificacao = "Obesidade grau III (mórbida)";
+}
+document.write("<h3>Seu IMC é: " + imc.toFixed(2) + "</h3>");
+document.write("<h3>Classificação: " + classificacao + "</h3>");
+</script>
+</body>
+</html>
